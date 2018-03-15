@@ -8,6 +8,7 @@ My portion of explosive ordnance disposal device was to build an arm that could 
 After 3D printing the physical arm, I had to assemble the arm. This meant slowly chipping away at the material to ensure that the servos would fit in their designated spot perfectly. I also meant a lot of hot glue.
 
 #Materials
+
 -3D printer
 
 -3 servo motors
