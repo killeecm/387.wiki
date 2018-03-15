@@ -1,3 +1,5 @@
 # Explosive Ordnance Disposal - ECE 387 Midterm Project
 
 My midterm project is the beginning of a bomb disposal robot. When it is complete it will be able to remotely drive round and pick things up. This will be especially useful for picking up things that people should not get close to (like explosives or chemical weapons). 
+
+My portion of explosive ordnance disposal device was to build an arm that could be attached to the top of a remote control car. To build the arm, I had to learn a lot about 3D printing. My friend, Evan Turner, has a TRONXY 3D printer that he allowed me to use to print the arm. After showing him what I was looking for, he taught me the basics on how to use his printer. I also used the website that is called "3D Printing" that is linked in the Code section.
