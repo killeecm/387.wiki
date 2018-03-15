@@ -10,7 +10,7 @@ After 3D printing the physical arm, I had to assemble the arm. This meant slowly
 
 After the assembly came the coding to move the arm. The code I made was based off of Arduino example of a potentiometer and an LED. This means that most of the code had to be edited. I figured out that I was able to move the servos by mapping the location of the potentiometer to the servo. Average potentiometers return a value between 0 and 1023 based on their position. This made it easy to map the position of the potentiometer to the position of the servo motor.
 
-Now that the arm is functioning it is time to create wireless capabilities and mount the arm on to of a car. This will allow the arm to accomplish its full function as an explosive removal robot.
+Now that the arm is functioning it is time to create wireless capabilities and mount the arm on to of a car. This will allow the arm to accomplish its full function as an explosive removal robot. A demonstration video of the arm can be found in the code section of the Github. It is called "Demo Video".
 # Materials
 
 -3D printer
