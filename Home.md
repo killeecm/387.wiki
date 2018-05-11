@@ -6,7 +6,7 @@ My midterm project was to just get the arm moving with the servo motors. The fin
 
 First was to create a transmitter code. This code would be uploaded to an Arduino Uno and connected to the three potentiometers that control the servos. This code can be found in the code section labeled "Transmitter Code". This was the most difficult part of the project. It is fairly simple to send a single signal to the receiver but it is much more difficult to send multiple signals at once. To do this, I had to introduce a data structure to help organize the sent data.
 
-The next step was to create the code for the receiver. This code was uploaded to an Arduino Nano. The Nano was connected to the three servos that control the arms. 
+The next step was to create the code for the receiver. This code was uploaded to an Arduino Nano. The Nano was connected to the three servos that control the arms. This code can be found in the code section labeled "Receiver Code". The most difficult part of this code was to determine which signal had to be assigned to a specific servo. This was solved by many tests in the receiver code (I left a few of them in the code to show how it was tested). 
 
 
 # Materials
