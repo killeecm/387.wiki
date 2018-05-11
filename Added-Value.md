@@ -4,4 +4,4 @@ The reason for 3D printing the arm is I wanted to work with something that no on
 
 -I designed the 3D arm using AutoCAD with the help of my friend Evan. I printed and assembled the arm on my own. 
 
--The only other code that I used to assist me is located in the code section and is the 
+-The only other code that I used to assist me is located in the code section and is the code section and is labeled "Transmitter Reference" and "Receiver Reference". 
